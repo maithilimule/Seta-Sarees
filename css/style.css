@@ -59,7 +59,7 @@ nav a:hover {
 .hero {
     display: flex;
     min-height: 200px;
-    padding: 50px 20px;
+    padding: 0;
     background-color: var(--secondary-color);
 }
 .hero-text {
