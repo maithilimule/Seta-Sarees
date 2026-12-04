@@ -93,3 +93,36 @@ nav a:hover {
     font-size: 16px;
     margin: 10px 0;
 }
+.section {
+    padding: 50px 20px;}
+.section h2 {
+    text-align: center;
+    font-size: 24px;
+    margin: 0 0 8px;
+    font-weight: bold;
+}
+.section-description {
+    text-align: center;
+    font-size: 16px;
+    margin: 0 0 20px;
+}
+.item-grid {
+    display: flex;
+    gap: 20px;
+}
+.item {
+    flex: 1;
+    background-color: var(--secondary-color);
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+.item h3 {
+    font-size: 18px;
+    margin: 10px 0
+    font-weight: 200px;
+}
+.item p {
+    font-size: 14px;
+    margin: 0;
+}
